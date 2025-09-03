@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027127795933",
+    "project_id": "reactproject-7528d",
+    "storage_bucket": "reactproject-7528d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027127795933:android:7acb5576488160729bbb34",
+        "android_client_info": {
+          "package_name": "com.reactproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARQGn7BxLbII-4u8c_oI8-NJWBkZWSVVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
